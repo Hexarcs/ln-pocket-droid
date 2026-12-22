@@ -1,0 +1,7 @@
+LN Pocket Droid is the minimal Lightning invoice API running natively on Android, phoenixd only.
+
+phoenixd runs in Termux (proot Debian) on the same phone; this app exposes the API on port 5000 and KIX Pocket POS / KIX Print POS charges against it. No LNbits, no external server, zero dependencies.
+
+Receive-only: uses the phoenixd limited password (creates invoices and checks payments, cannot move funds). Never expose ports 5000/9740 to the internet.
+
+Made by Hexarcs.

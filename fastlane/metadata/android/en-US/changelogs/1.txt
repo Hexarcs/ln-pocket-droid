@@ -1,0 +1,1 @@
+First release: native phoenixd-only server, ln-pocket compatible API.
