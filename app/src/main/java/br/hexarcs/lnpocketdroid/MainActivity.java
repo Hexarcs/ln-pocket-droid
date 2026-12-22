@@ -117,7 +117,8 @@ public class MainActivity extends Activity {
         layout.setPadding(pad, pad, pad, pad);
 
         TextView intro = new TextView(this);
-        intro.setText("Toque num botão para copiar os comandos e cole no Termux. "
+        intro.setText("O Termux recomendável é o do F-Droid; o da loja funciona em alguns celulares. "
+                + "Toque num botão para copiar os comandos e cole no Termux. "
                 + "O botão 1 roda no Termux; os botões 2 e 3, dentro do Debian (proot). "
                 + "Nunca cole sua seed nem a senha full em chat/print.");
         layout.addView(intro);

@@ -18,8 +18,8 @@ Sem LNbits, sem servidor externo.
 
 ### Pré-requisitos
 
-- Termux — **recomendado baixar do F-Droid** (a versão da Play Store é
-  antiga e sem manutenção).
+- Termux — **recomendável baixar do F-Droid**; a versão da loja
+  (Play Store) funciona em alguns celulares, mas é antiga e sem manutenção.
 - Wake-lock: rode `termux-wake-lock` numa sessão do Termux (fora do
   proot) sempre que o caixa for operar, senão o Android pode matar as
   sessões com a tela apagada. `termux-wake-unlock` libera ao fechar.
