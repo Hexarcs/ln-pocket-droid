@@ -85,6 +85,12 @@ proot-distro login debian
 
 ## Configurar o LN Pocket Droid
 
+O botão **Help** do app traz 3 botões que copiam os comandos prontos
+para colar no Termux: (1) instalar o proot Debian, (2) instalar o
+phoenixd dentro do Debian e (3) mostrar só a senha limited
+(`grep '^http-password-limited-access=' ~/.phoenix/phoenix.conf`,
+sem expor a senha full na tela).
+
 1. Abra o app e preencha:
    - **URL do phoenixd**: `http://127.0.0.1:9740` (padrão)
    - **Senha LIMITED**: `http-password-limited-access` do
